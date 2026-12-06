@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "HowTodo247.aternos.me",
-    "port": 33211,
+    "ip": "BigBossSMPMC.aternos.me",
+    "port": 20483,
     "version": "",
     "try-creative": false
   },
